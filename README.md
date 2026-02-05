@@ -52,8 +52,6 @@ Atualmente focado em construir sistemas escaláveis e resilientes utilizando arq
 ---
 
 ### 📫 Como me encontrar
-- **LinkedIn:** [linkedin.com/in/seu-perfil](https://www.linkedin.com/in/seu-perfil) (Adicione seu link aqui)
-- **Email:** seu-email@exemplo.com
-
----
-*"O código é como humor. Quando você tem que explicar, é ruim."*
+- **LinkedIn:** [linkedin.com/in/antonio-pedreira](https://www.linkedin.com/in/antonio-pedreira)
+- **Email:** antoniohp.dev@gmail.com
+  
